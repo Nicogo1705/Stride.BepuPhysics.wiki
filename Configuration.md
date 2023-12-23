@@ -18,7 +18,7 @@ Settings represent an instance of Bepu physics, defining various configurations 
 
 ### Properties
 
-1. TimeWrap
+1. TimeWarp
    - **Type:** float
    - **Description:** Allows you to choose the speed of the simulation.
 
