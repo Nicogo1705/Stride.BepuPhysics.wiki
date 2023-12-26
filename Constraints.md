@@ -17,6 +17,6 @@ These constraints play a crucial role in simulating realistic interactions and b
 1. Bodies
    - **Type:** List<BodyContainerComponent>
    - **Description:** Allows you to choose wich bodies to apply the constraint on. *(Refer to [Bepu Docs](https://github.com/bepu/bepuphysics2) for more details on how many entities for each constraints.)*
-
+   - **WARNING:** settings a non-valid number of entities result in bepu memory corruption & crash.
 2. Others
    - **Description:** *(Refer to [Bepu Docs](https://github.com/bepu/bepuphysics2) for more details on others properties.)*
