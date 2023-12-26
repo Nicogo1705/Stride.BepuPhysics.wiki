@@ -28,3 +28,5 @@ Note that in some videos, Bepu simulation settings had been tweaked to maximize 
 - [Car & Ropes](https://youtu.be/Odmg_he3CQ4)
 - [Super Car](https://youtu.be/IxJKTk29Nsw)
 - [AllScenes (comming soon)](https://www.youtube.com/@Nicogo17)
+*These videos were recorded in 1080p using OBS, demonstrating the integration in Debug mode on hardware featuring an i7 6700k & GTX 970.*
+
