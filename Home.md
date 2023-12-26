@@ -17,3 +17,14 @@ Welcome to our documentation. Please note that the library is in active developm
 
 - Clone this repository to your local machine and run the Stride project. You will find some samples to explore.
 - Use our NuGet package in your Stride project (*[Stride.BepuPhysics NuGet](https://www.nuget.org/packages/Stride.BepuPhysics/)*).
+
+## Showcase
+Note that in some videos, Bepu simulation settings had been tweaked to maximize performance.
+
+- [Demo](https://www.youtube.com/watch?v=EfCq23aUThM)
+- [Stress Test](https://www.youtube.com/watch?v=-3EgJr2k4uE)
+- [The Mixer](https://www.youtube.com/watch?v=dMS5TSkN6q0)
+- [Optimisations](https://youtu.be/71fn0AcVWng) 
+- [Car & Ropes](https://youtu.be/Odmg_he3CQ4)
+- [Super Car](https://youtu.be/IxJKTk29Nsw)
+- [AllScenes (comming soon)](https://www.youtube.com/@Nicogo17)
