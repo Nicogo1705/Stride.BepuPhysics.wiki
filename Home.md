@@ -10,12 +10,13 @@ Welcome to our documentation. Please note that the library is in active developm
 ## Showcase
 Note that in some videos, Bepu simulation settings had been tweaked to maximize performance.
 
-- [Demo](https://www.youtube.com/watch?v=EfCq23aUThM)
-- [Stress Test](https://www.youtube.com/watch?v=-3EgJr2k4uE)
-- [The Mixer](https://www.youtube.com/watch?v=dMS5TSkN6q0)
+- [Demo](https://youtu.be/EfCq23aUThM)
+- [Stress Test](https://youtu.be/-3EgJr2k4uE)
+- [The Mixer](https://youtu.be/dMS5TSkN6q0)
 - [Optimisations](https://youtu.be/71fn0AcVWng) 
 - [Car & Ropes](https://youtu.be/Odmg_he3CQ4)
 - [Super Car](https://youtu.be/IxJKTk29Nsw)
-- [AllScenes (comming soon)](https://www.youtube.com/@Nicogo17)
+- [Showcase](https://youtu.be/1OqtaVqSP78)
+
 *These videos were recorded in 1080p using OBS, demonstrating the integration in Debug mode on hardware featuring an i7 6700k & GTX 970.*
 
